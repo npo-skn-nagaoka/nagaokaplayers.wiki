@@ -8,13 +8,17 @@
 
 ## Generateする
 
-そのままではサイトには反映されないので、記事投稿後にShifterでGenerateする必要があります。
+そのままではサイトには反映されないので、記事投稿後にShifterでGenerate（ジェネレイト）する必要があります。
 
 Generateの仕方には2通りあります。
 
 1. WordPress の管理バーのメニューをクリック
 
+![](https://github.com/npo-skn-nagaoka/nagaokaplayers/blob/master/docs/howto_generate02.png)
+
 2. Shifterの管理画面で「Generate」ボタンをクリック
+
+![](https://github.com/npo-skn-nagaoka/nagaokaplayers/blob/master/docs/howto_generate01.png)
 
 Generateしてもブラウザのキャッシュとかの関係でサイトにはすぐに反映されない場合があるので、その時は1～2分時間を置いてリロードしてみてください。
 
