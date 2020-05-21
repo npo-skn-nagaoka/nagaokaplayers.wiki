@@ -6,3 +6,4 @@
 * [[NAGAOKA PLAYERS SNS運用のポイント]]
   * [[Twitter]]
   * [[Facebook]]
+  * [[テンプレート文例]]
